@@ -32,7 +32,7 @@ and `go.sum`, and compiled locally by `go tool`.
 
 ## Prerequisites
 
-- [Go](https://go.dev) 1.27+ (`.go-version` pins 1.27.1 for
+- [Go](https://go.dev) 1.27+ (`.go-version` pins 1.27.4 for
   asdf/gvm/mise; `GOTOOLCHAIN=auto` upgrades automatically)
 - [pandoc](https://pandoc.org) ≥ 3.10 — required by the markdown gate;
   `task doctor` verifies it
